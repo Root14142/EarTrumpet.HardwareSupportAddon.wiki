@@ -9,4 +9,4 @@
 
 ## 使ってるデバイス
 KORG nanoKONTROL2 USB MIDIコントローラ  
-<a href="https://www.amazon.co.jp/dp/B004M8UZS8" target="_blank" rel="noopener noreferrer">https://www.amazon.co.jp/dp/B004M8UZS8</a>
+<a href="https://www.amazon.co.jp/dp/B004M8UZS8" target="_blank" rel="noopener noreferrer">Amazon</a>
