@@ -6,3 +6,7 @@
 3. EarTrumpetのプロジェクトを開く
 4. 既存のプロジェクトで本プロジェクトを追加
 5. Debugでビルド（Releaseではアドオンが追加されない) ←ちょっと知識不足で理由がわからない
+
+## 使ってるデバイス
+KORG nanoKONTROL2 USB MIDIコントローラ  
+<a>https://www.amazon.co.jp/dp/B004M8UZS8</a>
